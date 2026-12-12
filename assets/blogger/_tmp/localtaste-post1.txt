@@ -214,8 +214,8 @@
       "headline": "2026 서울빛초롱축제 저녁 코스 — 청계광장부터 삼일교 산책 후 종각·관철동 한식 동선",
       "description": "2026 서울빛초롱축제(12.11~2027.01.31, 18:00~23:00, 청계광장~삼일교)를 걷는 저녁 동선과 삼일교 288m 지점 비범 청계천점(12월 18일 오픈 예정) 안내. 종각역 4번 출구 도보 5분, 영업시간·가격은 미확정.",
       "inLanguage": "ko-KR",
-      "datePublished": "2026-12-12T22:00:00+09:00",
-      "dateModified": "2026-12-12T22:00:00+09:00",
+      "datePublished": "2026-12-12T21:55:00+09:00",
+      "dateModified": "2026-12-12T21:58:00+09:00",
       "author": {
         "@type": "Organization",
         "name": "로컬 맛 코스 노트"
@@ -228,8 +228,8 @@
         { "@type": "Event", "name": "2026 서울빛초롱축제", "startDate": "2026-12-11", "endDate": "2027-01-31", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": { "@type": "Place", "name": "청계천 청계광장 ~ 삼일교", "address": { "@type": "PostalAddress", "addressLocality": "서울특별시", "addressCountry": "KR" } } },
         { "@type": "Restaurant", "name": "비범 청계천점", "servesCuisine": "한식", "address": { "@type": "PostalAddress", "streetAddress": "청계천로 63, 1층", "addressLocality": "종로구", "addressRegion": "서울특별시", "addressCountry": "KR" }, "publicAccess": true }
       ],
-      "url": "",
-      "mainEntityOfPage": ""
+      "url": "https://localtastecourse.blogspot.com/2026/12/2026.html",
+      "mainEntityOfPage": "https://localtastecourse.blogspot.com/2026/12/2026.html"
     },
     {
       "@type": "FAQPage",
