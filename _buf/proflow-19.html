@@ -1,0 +1,308 @@
+<div style="font-size:18px;line-height:1.8;color:#1f2937;font-family:inherit;">
+
+<p style="margin:0 0 6px;"><img src="https://raw.githubusercontent.com/lsk7209/contentos-instagram-media/main/assets/blogger/proflow-ai/19.jpg" alt="A lawyer's desk with a gavel, a model house, house keys, and a laptop showing a mortgage contract" loading="lazy" style="width:100%;height:auto;border-radius:10px;display:block;margin:0;"></p>
+<p style="font-size:14px;color:#64748b;line-height:1.6;margin:0 0 22px;">The document set arrives as PDFs and phone photos. TRID starts a clock on the three business days the borrower gets to see the numbers.</p>
+
+<p style="display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0e7490;background:#ecfeff;border:1px solid #a5f3fc;padding:6px 12px;border-radius:999px;margin:0 0 20px;">Mortgage Technology · Software Comparison</p>
+
+<div style="background:#f0f9ff;border:1px solid #bae6fd;border-left:5px solid #0e7490;border-radius:12px;padding:20px 24px;margin:0 0 28px;">
+<p style="font-size:15px;font-weight:800;color:#155e75;margin:0 0 12px;letter-spacing:.04em;text-transform:uppercase;">Key Takeaways</p>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:10px;">Seat prices are public. ARIVE lists Core at $49.99 a month billed yearly ($59.99 monthly) for an NMLS-licensed originator, Pro at $69.99 ($79.99), and Non-Del at $99.99; support seats run $19.99 to $49.99. LendingPad advertises broker entry at $59 a month, with seats commonly $40 to $100. Floify's site now routes to a demo; older directory listings showed $79 per user.</li>
+<li style="margin-bottom:10px;">Document AI is priced by unit, not by seat. LenderAnalyzer publishes $99 a month for 2,500 pages, $199 for 10,000 pages, and $399 for 35,000. Ocrolus publishes its billing units, per application or per funded loan on mortgage tiers, but not its prices.</li>
+<li style="margin-bottom:0;">TRID and ECOA limit what can be automated. The Loan Estimate is due within three business days of the application (12 CFR 1026.19(e)), the Closing Disclosure three business days before consummation (1026.19(f)), and an adverse-action notice with specific reasons within 30 days (12 CFR 1002.9). CFPB Circular 2022-03 says a black-box model is no excuse.</li>
+</ul>
+</div>
+
+<!--more-->
+
+<p>A three-loan-officer brokerage closes 20 to 40 loans a month. Every file brings pay stubs, W-2s, bank statements, tax returns, and an appraisal, and a processor reads each page to compute qualifying income.</p>
+
+<p>Document AI does that reading now. The question for a small broker is what it costs, which parts of the job it is allowed to finish alone, and where the federal disclosure clock still requires a person to sign.</p>
+
+<p>This guide compares the published prices for the broker's loan origination stack and the document AI layer, models a four-seat brokerage at 25 loans a month, and sets out the TRID, ECOA, HMDA, and licensing rules that constrain the software.</p>
+
+<h2>1. What AI reads in a broker's file</h2>
+
+<h3>Classification and extraction</h3>
+<p>The tool identifies each uploaded document, then extracts fields: employer, pay dates, gross income, account balances, transaction lines. Ocrolus lists 2,100-plus document types in its classification step and per-form extraction for pay stubs, W-2s, and tax forms. LenderAnalyzer bills by page and computes cash-flow metrics from bank statements.</p>
+
+<h3>Income calculation and conditions</h3>
+<p>Ocrolus sells mortgage tiers that go beyond extraction: Analyze: Income and Assets calculates qualifying income; Analyze: Inspect generates underwriting conditions and flags discrepancies; Analyze: Inspect Plus adds hazard insurance, title, appraisal, and investor overlays. Its documentation says calculations can follow Fannie Mae, Freddie Mac, FHA, VA, or USDA guidelines.</p>
+
+<h3>Fraud checks</h3>
+<p>Ocrolus's Detect feature scores documents for tampering and metadata anomalies. The company says it is included at no added cost for mortgage customers. A score is a flag for a person, not a conclusion.</p>
+
+<h3>Point-of-sale and disclosure workflow</h3>
+<p>The loan origination system and point of sale carry the application, the Loan Estimate, and the Closing Disclosure. ARIVE bundles a point of sale and pricing engine into its seat price; Floify is a point-of-sale layer that can sit beside an existing LOS.</p>
+
+<h2>2. Published pricing for the broker stack</h2>
+
+<p>List prices from vendor pages and independent pricing checks, read December 2026. Quote-only items are marked.</p>
+
+<div style="overflow-x:auto;" tabindex="0">
+<table style="border-collapse:collapse;width:100%;min-width:880px;font-size:16px;line-height:1.6;">
+<thead>
+<tr>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Product</th>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Published price</th>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Billing unit</th>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">ARIVE Core</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$49.99 originator, $19.99 support (yearly); $59.99 and $24.99 monthly</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Seat</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">LOS, point of sale, pricing, realtor portal; unlimited pricing requests</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">ARIVE Pro</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$69.99 originator, $34.99 support (yearly); $79.99 and $39.99 monthly</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Seat</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Adds e-sign, external document sharing, white-label, Zapier</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">ARIVE Non-Del</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$99.99 originator, $49.99 support; contract processor $49.99 yearly ($59.99 monthly)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Seat</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Adds MERS support, margin management, disclosures through DocMagic</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">LendingPad</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Advertised broker entry $59 a month; seats commonly $40 to $100; lender edition $100 to $200 per closed loan</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Seat, or per closed loan for lenders</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Independent comparison reports 12-month broker agreements</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Floify</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Not published; demo request; older directory listings showed $79 per user a month</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Confirmed in quote</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Point of sale and document collection for broker or lender editions</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">LenderAnalyzer</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Starter $99, Plus $199, Pro from $399, Enterprise $3,990 a month; yearly billing half price</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Pages: 2,500, 10,000, 35,000, 350,000 a month</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Bank statement analysis, 25 pages per document on Starter; Pro AI allowance is smaller</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Ocrolus</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Not published; custom quote</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Per application, per funded loan on Analyze tiers, or per form, statement, or page</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Mortgage tiers: Pre-Qual, Home Equity, Analyze: Income and Assets, Inspect, Inspect Plus</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:14px;color:#64748b;line-height:1.6;margin:0 0 22px;">Vendor pricing pages read December 2026. LendingPad and Floify figures are from independent pricing checks, not from the vendors' own pages. Setup fees and per-loan surcharges are excluded.</p>
+
+<h2>3. What a three-LO brokerage pays at 25 loans a month</h2>
+
+<p>Model a brokerage with three licensed loan originators and one processor, closing 25 loans a month. Every figure is per month unless marked annual.</p>
+
+<div style="overflow-x:auto;" tabindex="0">
+<table style="border-collapse:collapse;width:100%;min-width:800px;font-size:16px;line-height:1.6;">
+<thead>
+<tr>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Stack</th>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Monthly</th>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Annual</th>
+<th style="background:#0e7490;color:#ffffff;text-align:left;padding:11px 12px;border:1px solid #0e7490;font-weight:700;">Per loan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">ARIVE Core: 3 originators at $59.99, 1 support at $24.99</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$204.96</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$2,459.52</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$8.20</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">ARIVE Pro: 3 originators at $79.99, 1 support at $39.99</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$279.96</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$3,359.52</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$11.20</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">LendingPad at the reported $59 entry price for 4 seats</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$236</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$2,832</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$9.44</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">Floify at the reported $79 per user for 4 users</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$316</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$3,792</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$12.64</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">LenderAnalyzer Starter, assuming 100 pages per file (2,500 pages)</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$99</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$1,188</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$3.96</td>
+</tr>
+<tr>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">LenderAnalyzer Plus, 10,000 pages</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$199</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$2,388</td>
+<td style="padding:10px 12px;border:1px solid #e2e8f0;">$7.96</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:14px;color:#64748b;line-height:1.6;margin:0 0 22px;">Arithmetic on published or reported prices at 25 loans a month. Yearly billing for ARIVE is the 12-month seat total at the yearly rate. A 100-page file (statements, pay stubs, tax returns) is a planning assumption, not a measured average.</p>
+
+<p>The entire seat stack costs less than $13 a loan. The document AI layer is where the volume lives: a file that runs 200 pages doubles the page count and moves a 25-loan shop from Starter to Plus. Ask vendors for your own average page count from the last 50 funded files, then price that number.</p>
+
+<p>Time is the other side. If a processor spends 1.5 hours a loan on document collection and data entry, 25 loans is 37.5 hours a month. At a $28 hourly loaded cost that is $1,050. A $99 to $199 page plan covers the extraction for a fraction of that.</p>
+
+<h2>4. The TRID clock is the constraint</h2>
+
+<p>Regulation Z, 12 CFR 1026.19(e), requires the creditor to deliver the Loan Estimate no later than three business days after receiving the application, and the estimate must reflect the best information reasonably available at that time. Section 1026.19(f) requires the Closing Disclosure at least three business days before consummation.</p>
+
+<p>A document tool cannot shorten these clocks. What it can do is timestamp when an application was received and when a disclosure was delivered, and flag a change in loan terms that would require a revised disclosure. Build a check of that log into the workflow rather than leaving disclosure dates in an email thread.</p>
+
+<h2>5. Adverse action when the model says no</h2>
+
+<p>Under 12 CFR 1002.9(a), a creditor must notify the applicant of adverse action within 30 days of a completed application, and the notice must include the specific reasons or disclose the right to request them. Section 1002.9(b)(2) requires reasons that are specific and indicate the principal reason or reasons for the action.</p>
+
+<p>The CFPB addressed AI directly in Circular 2022-03: the adverse-action rules apply equally to credit decisions made with complex algorithms, and a creditor cannot excuse noncompliance because the technology is too opaque to explain. Circular 2023-03 adds that the checklist of reasons on the CFPB sample forms may not be used if those reasons do not accurately describe the principal reason for the decision.</p>
+
+<p>HMDA also applies: 12 CFR Part 1003 requires covered lenders to collect, record, and report application and loan data. Under the SAFE Act, 12 CFR Part 1010, loan originators must be licensed or registered through NMLS. A broker that lets an AI tool make or explain a credit decision without a licensed originator in the loop is exposing both duties at once.</p>
+
+<h2>6. Where these tools fail</h2>
+
+<p><strong>Phone photos break the OCR.</strong> Income documents arrive as blurry photos and partial bank statements. Test the tool on the worst files you actually receive, not the clean sample pack.</p>
+
+<p><strong>The guidelines go stale.</strong> Agency and investor overlays change. If the tool reads your own guideline files, someone has to keep them current, and a stale file produces outdated answers.</p>
+
+<p><strong>The audit trail is missing.</strong> If a discrepancy or a condition came from an AI step, the file should show the source document and page. Ask for a link from each flag to its source.</p>
+
+<p><strong>Borrower data moves outside the BAA.</strong> Verify that the vendor is covered by a business associate agreement, where borrower data is stored, and what is deleted after closing.</p>
+
+<div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #155e75;border-radius:12px;padding:20px 24px;margin:0 0 28px;">
+<p style="font-size:15px;font-weight:800;color:#155e75;margin:0 0 12px;letter-spacing:.04em;text-transform:uppercase;">Pre-signature checklist</p>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:8px;">✓ Your own last 50 files run through the tool: average page count, extraction accuracy, and time to review.</li>
+<li style="margin-bottom:8px;">✓ A written per-unit price: per application, per funded loan, per page, or per form, with overage rates.</li>
+<li style="margin-bottom:8px;">✓ Disclosure dates and application receipt timestamped in the system, with a revised-disclosure alert.</li>
+<li style="margin-bottom:8px;">✓ Adverse-action reasons traced to the actual factor, with a licensed originator reviewing each denial.</li>
+<li style="margin-bottom:8px;">✓ Business associate agreement, data retention, deletion, and audit-log export confirmed in writing.</li>
+<li style="margin-bottom:0;">✓ Seat count and contract term in writing, including the notice period to cancel.</li>
+</ul>
+</div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How much does loan origination software cost for a small mortgage broker?</h3>
+<p>ARIVE publishes Core at $49.99 to $59.99 a seat a month for originators and $19.99 to $24.99 for support seats, Pro at $69.99 to $79.99, and Non-Del at $99.99. LendingPad advertises broker entry at $59 a month. Floify's site no longer prints a price; older listings showed $79 per user.</p>
+
+<h3>How much does AI document extraction cost per loan?</h3>
+<p>LenderAnalyzer publishes $99 a month for 2,500 pages and $199 for 10,000, or half that billed yearly. At 25 loans and 100 pages a file that is $3.96 a loan on Starter. Ocrolus publishes its units (per application or per funded loan) but quotes the price privately.</p>
+
+<h3>What is the TRID three-day rule?</h3>
+<p>The Loan Estimate must be delivered within three business days after the application is received, and the Closing Disclosure at least three business days before consummation, under 12 CFR 1026.19(e) and (f). A change in loan terms can require a revised disclosure and a new waiting period.</p>
+
+<h3>Can a broker use AI to make a credit decision?</h3>
+<p>AI can read documents, compute qualifying income, and flag discrepancies. A credit decision must still meet ECOA and Regulation B: an adverse-action notice with specific reasons within 30 days. CFPB Circular 2022-03 says an opaque model is not a defense, and loan originators must be licensed through NMLS.</p>
+
+<h3>Do AI document tools help with HMDA and adverse action notices?</h3>
+<p>They can capture the data HMDA requires and link each reason to the source document, but responsibility stays with the lender. Under 12 CFR Part 1003 and 12 CFR 1002.9, the lender must report the data and issue accurate notices regardless of the tool used.</p>
+
+<p style="font-size:15px;color:#475569;line-height:1.7;margin:24px 0 8px;">ProFlow AI Guide evaluates software from published pricing, vendor documentation, and public regulatory guidance. This article is editorial analysis, not legal or compliance advice. Confirm disclosure, adverse-action, and licensing duties with your compliance counsel and regulator.</p>
+
+<h2>Sources and further reading</h2>
+<ul style="margin:0 0 24px;padding-left:24px;font-size:16px;line-height:1.7;">
+<li style="margin-bottom:8px;"><a href="https://www.arive.com/pricing" style="color:#1d4ed8;text-decoration:underline;">ARIVE seat pricing for broker and non-delegated plans</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.mortgagetechreview.com/compare/lendingpad-vs-arive/" style="color:#1d4ed8;text-decoration:underline;">LendingPad vs ARIVE pricing and contract comparison, 2026</a></li>
+<li style="margin-bottom:8px;"><a href="https://lenderanalyzer.com/floify-pricing" style="color:#1d4ed8;text-decoration:underline;">Floify pricing check, December 2026</a></li>
+<li style="margin-bottom:8px;"><a href="https://lenderanalyzer.com/pricing" style="color:#1d4ed8;text-decoration:underline;">LenderAnalyzer page-based pricing</a></li>
+<li style="margin-bottom:8px;"><a href="https://docs.ocrolus.com/docs/product-sku-overview" style="color:#1d4ed8;text-decoration:underline;">Ocrolus product SKUs and billing units</a></li>
+<li style="margin-bottom:8px;"><a href="https://addy.com/blog/ocrolus-pricing" style="color:#1d4ed8;text-decoration:underline;">Ocrolus pricing structure and mortgage tiers explained, December 2026</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-C/section-1026.19" style="color:#1d4ed8;text-decoration:underline;">12 CFR 1026.19, Loan Estimate and Closing Disclosure timing</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.ecfr.gov/current/title-12/section-1002.9" style="color:#1d4ed8;text-decoration:underline;">12 CFR 1002.9, ECOA notifications</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/" style="color:#1d4ed8;text-decoration:underline;">CFPB Circular 2022-03, adverse action notices and complex algorithms</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.federalregister.gov/documents/2024/04/17/2024-08003/consumer-financial-protection-circular-2023-03-adverse-action-notification-requirements-and-proper" style="color:#1d4ed8;text-decoration:underline;">CFPB Circular 2023-03, adverse action sample forms and AI</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.ecfr.gov/current/title-12/chapter-X/part-1003" style="color:#1d4ed8;text-decoration:underline;">12 CFR Part 1003, Regulation C (HMDA)</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.ecfr.gov/current/title-12/chapter-X/part-1010" style="color:#1d4ed8;text-decoration:underline;">12 CFR Part 1010, S.A.F.E. Mortgage Licensing Act regulations</a></li>
+<li style="margin-bottom:8px;"><a href="https://www.nmls.org/" style="color:#1d4ed8;text-decoration:underline;">NMLS, Nationwide Multistate Licensing System</a></li>
+<li style="margin-bottom:0;"><a href="https://commons.wikimedia.org/wiki/File:Property_Contract_Law_and_Mortgages.jpg" style="color:#1d4ed8;text-decoration:underline;">Cover photo: advokatsmart.no via Wikimedia Commons, CC BY 2.0</a></li>
+</ul>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AI Document Extraction & Disclosure Compliance Tools for Small Mortgage Brokers: 2026 Pricing, TRID and ECOA Rules",
+      "description": "A 2026 comparison of AI document extraction and disclosure compliance tools for small mortgage brokers: ARIVE, LendingPad, Floify, LenderAnalyzer, and Ocrolus pricing, a four-seat cost model, TRID timing, and ECOA adverse-action rules.",
+      "image": "https://raw.githubusercontent.com/lsk7209/contentos-instagram-media/main/assets/blogger/proflow-ai/19.jpg",
+      "datePublished": "2026-12-31T09:00:00+09:00",
+      "dateModified": "2026-12-31T09:00:00+09:00",
+      "author": {
+        "@type": "Organization",
+        "name": "ProFlow AI Guide Editorial Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ProFlow AI Guide"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://proflow.klick.kr/2026/12/ai-document-extraction-compliance-mortgage-brokers-2026.html"
+      },
+      "url": "https://proflow.klick.kr/2026/12/ai-document-extraction-compliance-mortgage-brokers-2026.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does loan origination software cost for a small mortgage broker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ARIVE publishes Core at $49.99 to $59.99 a seat a month for originators and $19.99 to $24.99 for support seats, Pro at $69.99 to $79.99, and Non-Del at $99.99. LendingPad advertises broker entry at $59 a month. Floify's site no longer prints a price; older listings showed $79 per user."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does AI document extraction cost per loan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LenderAnalyzer publishes $99 a month for 2,500 pages and $199 for 10,000, or half that billed yearly. At 25 loans and 100 pages a file that is $3.96 a loan on Starter. Ocrolus publishes its units (per application or per funded loan) but quotes the price privately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the TRID three-day rule?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Loan Estimate must be delivered within three business days after the application is received, and the Closing Disclosure at least three business days before consummation, under 12 CFR 1026.19(e) and (f). A change in loan terms can require a revised disclosure and a new waiting period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a broker use AI to make a credit decision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI can read documents, compute qualifying income, and flag discrepancies. A credit decision must still meet ECOA and Regulation B: an adverse-action notice with specific reasons within 30 days. CFPB Circular 2022-03 says an opaque model is not a defense, and loan originators must be licensed through NMLS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do AI document tools help with HMDA and adverse action notices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They can capture the data HMDA requires and link each reason to the source document, but responsibility stays with the lender. Under 12 CFR Part 1003 and 12 CFR 1002.9, the lender must report the data and issue accurate notices regardless of the tool used."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</div>
